@@ -36,6 +36,8 @@ security automation task using AWS services to detect and respond to threats in 
 3. EventBridge captures the GuardDuty finding and triggers an automated response.
 4. Lambda function is executed to stop the trusted EC2 instance as a protective measure.
 5. SNS sends an email notification to inform users about the detected threat and automated action taken.
+
+
 This security automation workflow ensures a fast and efficient response to potential threats, reducing risks and strengthening cloud security.
 
 

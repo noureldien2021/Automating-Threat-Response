@@ -27,7 +27,7 @@ security automation task using AWS services to detect and respond to threats in 
 
 # Architecture Diagram
 
-![Architecture Diagram](https://github.com/noureldien2021/Migration/blob/master/migration.jpg)
+![Architecture Diagram](https://github.com/noureldien2021/Automating-Threat-Response/blob/main/Automating-Threat-Response.jpg)
 
 
 # WorkFlow
